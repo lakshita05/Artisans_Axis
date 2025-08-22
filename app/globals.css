@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --artisan-bg-light: #fefbf7;
+  --artisan-card-white: #ffffff;
+  --artisan-text-primary: #2d3748;
+  --artisan-accent-orange: #e53e3e;
+  --artisan-accent-yellow: #d69e2e;
+  --artisan-soft-gray: #f7fafc;
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
+}
+
+@layer utilities {
+  .bg-artisan-bg-light {
+    background-color: var(--artisan-bg-light);
+  }
+
+  .bg-artisan-card-white {
+    background-color: var(--artisan-card-white);
+  }
+
+  .text-artisan-text-primary {
+    color: var(--artisan-text-primary);
+  }
+
+  .text-artisan-accent-orange {
+    color: var(--artisan-accent-orange);
+  }
+
+  .bg-artisan-accent-orange {
+    background-color: var(--artisan-accent-orange);
+  }
+
+  .text-artisan-accent-yellow {
+    color: var(--artisan-accent-yellow);
+  }
+
+  .bg-artisan-accent-yellow {
+    background-color: var(--artisan-accent-yellow);
+  }
+
+  .bg-artisan-soft-gray {
+    background-color: var(--artisan-soft-gray);
+  }
+
+  .border-artisan-accent-orange {
+    border-color: var(--artisan-accent-orange);
+  }
+
+  .hover\:bg-artisan-accent-orange:hover {
+    background-color: var(--artisan-accent-orange);
+  }
+
+  .hover\:bg-artisan-accent-yellow:hover {
+    background-color: var(--artisan-accent-yellow);
+  }
+
+  .hover\:text-artisan-accent-orange:hover {
+    color: var(--artisan-accent-orange);
+  }
+}
